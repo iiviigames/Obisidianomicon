@@ -1,3 +1,4 @@
+
 # ⛧ Obsidianomicon ⛧
 
 <div align="center"> creating the perfect environment to write fast and excellently while being limited by the device you must write on! </div>
@@ -8,11 +9,21 @@
 > There is a lot to learn from the pain I have endured for users of all Obsidian flavors, and so, I invite you to peruse the tome as needed.
 >
 
+<details name="requirements">
+  <summary>Graduation Requirements</summary>
+  <br>
+  <div style="padding-left: 20px;">
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <sub>Requires 40 credits, including a passing grade in health, geography,
+    history, economics, and wood shop.<
+  </div>
+</details>
+
 The Obsidianomicon can be used in two ways.
 
 1. Download the [WITCHFINDER'S TOMB](dlvault).[^0]
 2. Read and learn.
-
+3. [Lesson By Lesson](#lbl)
 
 ## THE ETHICS AND PREMISE
 
@@ -59,11 +70,78 @@ This repo is also my thank you doc to Jamie, where I have shown what can be done
 Follow the [Android Docs](./OS/ANDROID/README.md).
 
 
+<a name="lbl"></a>
+
+# Learning
+
+## Lesson By Leason
+
+
+> [!tip]
+> This is a series of helpful, _platform-agnostic_, helpful additions that can be completee in **under 20 minutes**!
+> 
+> They take the form of pseudo blog posts, which are actually just get hub issues in the disguise!
+
+## By Style
+
+### ⟢ Text ⟡ &amp; ⟡ GIF ⟣
+
++ [Link Encoder Block](https://github.com/iiviigames/Obisidianomicon/issues/1)
+
+### ⟢ Video ⟡ &amp; ⟡ Walkthrough ⟣ 
 
 
 
 
+- - - - - 
 
+## By Usability
+
+
+### ⟢ In ⟡ Note ⟡ Tools ⟣ 
+
+### ⟢ General ⟡ Use ⟣ 
+
+### ⟢ Templates ⟡ &amp; ⟡ Scripts ⟣ 
+
+- - - - - 
+
+## By Dependency
+
+### ⟢ Vanilla ⟣ 
+
+> Read [^van] that find out what vanilla means.
+
+
+
+### ⟢ Chocolate ⟣ 
+
+> Read [^choc] that `←` find out what chocolate means.
+>
+
+#### ⟢ Templater ⟣
+
+#### ⟢ Meta-Bind ⟣
+
+#### ⟢  Code ⟡ Emitter ⟣
+
+<div align="left">
+  <details>
+    <summary><a href="" name="pCodeE" alt="Code Emitter, by 🝍">Code Emitter</a></summary>
+    <br>
+    <p> this plug-in allows you to run code blocks inside of your notes.
+all of the tutorials that I will show you involve these languages listed below however, the plug-in does support others! 
+<ul>
+  <li>JavaScript</li>
+  <li>HTML</li>
+  <li>Python</li>
+  <li>Markdown</li>
+</ul>
+</p>
+  </details>
+</div>
+
+- - - - - 
 
 
 <!-- REFERENCE LINKS -->
@@ -79,3 +157,6 @@ Follow the [Android Docs](./OS/ANDROID/README.md).
 [^0]: The vault aint uploaded yet.
 [^1]: Jamie if you ever see this, I would love to show you the amount of effort I put into fixing some incredibly vicious bugs in key build, and I did it all by having to reverse engineer your specification, and without any access to documentation of any kind. That experience made me an incredibly more confident programmer, and on top of it all I'm very grateful for the level of customization that key build aloud although C key was kind of the better application in many regards.. You have been sorely overlooked in the App Store and I will proselytize your good name for as long as I can because writing 2 million words on an iPad was only possible because you gave me the application to prevent myself from getting carpal tunnel. I seriously love you, man.
 [^2]: this vault is meant to completely minimize the dependency on extraneous nonsense. We are going to make this perfect using only excellently designed third-party plug-ins and our own hard-working ethic. This also means that if an AI had any hand in creating it., it will not be included in this project. Without a concerted effort to stop using AI assisted applications we will all be dead by the year 2100. See [p<sup>DOOM</sup>][pdoom]
+
+[^van]: Vanilla means **no external plug-ins outside of stock Obsidian will be required**.
+[^choc]: Chocolate means **at least one other plug-in that will be available to download is required**. chocolate always makes room for its lessons by a single plug-in at a time and at the end of each lesson May present options on how you could use the same concept in conjunction with a secondary one however this is bonus and not part of the main lesson.
